@@ -53,14 +53,14 @@ span.code {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="359.27273297479155" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="359.27273297479155" y="0" width="53.373583270625346" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="412.64631624541687" y="0" width="11.838276994333095" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="424.48459323975" y="0" width="7.681843460295033" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="432.166436700045" y="0" width="6.939829073404619" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="439.1062657734496" y="0" width="6.040274259490981" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="445.1465400329406" y="0" width="5.0562780027649445" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="450.2028180357055" y="0" width="9.797181964294424" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="360.0614768976703" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="360.0614768976703" y="0" width="52.95399845538266" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="413.0154753530529" y="0" width="11.745212954763678" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="424.7606883078166" y="0" width="7.6214543188602475" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="432.38214262667685" y="0" width="6.88527311667194" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="439.2674157433488" y="0" width="5.992789957259797" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="445.26020570060854" y="0" width="5.01652917307051" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="450.27673487367906" y="0" width="9.723265126320884" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -72,7 +72,7 @@ span.code {
                                 TypeScript
                             </div>
                             <small>
-                                <div>78.1%</div>
+                                <div>78.27%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -83,7 +83,7 @@ span.code {
                                 Dart
                             </div>
                             <small>
-                                <div>2.57%</div>
+                                <div>2.55%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -94,7 +94,7 @@ span.code {
                                 TeX
                             </div>
                             <small>
-                                <div>1.51%</div>
+                                <div>1.5%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -105,7 +105,7 @@ span.code {
                                 Shell
                             </div>
                             <small>
-                                <div>1.1%</div>
+                                <div>1.09%</div>
                             </small>
                         </div>
                     </section>
@@ -118,7 +118,7 @@ span.code {
                                 Python
                             </div>
                             <small>
-                                <div>11.6%</div>
+                                <div>11.51%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -129,7 +129,7 @@ span.code {
                                 JavaScript
                             </div>
                             <small>
-                                <div>1.67%</div>
+                                <div>1.66%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -140,7 +140,7 @@ span.code {
                                 Jupyter Notebook
                             </div>
                             <small>
-                                <div>1.31%</div>
+                                <div>1.3%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -151,7 +151,7 @@ span.code {
                                 Other
                             </div>
                             <small>
-                                <div>2.13%</div>
+                                <div>2.11%</div>
                             </small>
                         </div>
                     </section>
