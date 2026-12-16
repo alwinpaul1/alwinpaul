@@ -53,14 +53,14 @@ span.code {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="361.7906982339043" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="361.7906982339043" y="0" width="52.027008186222815" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="413.8177064201271" y="0" width="11.539606231270461" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="425.35731265139754" y="0" width="7.487633506473749" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="432.8449461578713" y="0" width="6.764742441636314" height="8" fill="#3D6117"/>
-                    <rect mask="url(#languages-bar)" x="439.6096885995076" y="0" width="5.887882714416192" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="445.49757131392374" y="0" width="4.928711938035633" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="450.4262832519594" y="0" width="9.57371674804055" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="362.11201083697387" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="362.11201083697387" y="0" width="52.081675942381146" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="414.193686779355" y="0" width="11.5517315562047" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="425.7454183355597" y="0" width="7.497603785207858" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="433.24302212076753" y="0" width="6.771850543815659" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="440.0148726645832" y="0" width="5.894069449878059" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="445.90894211446124" y="0" width="4.933890817848186" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="450.8428329323094" y="0" width="9.15716706769055" height="8" fill="#ededed"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -72,7 +72,7 @@ span.code {
                                 TypeScript
                             </div>
                             <small>
-                                <div>78.65%</div>
+                                <div>78.72%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -118,7 +118,7 @@ span.code {
                                 Python
                             </div>
                             <small>
-                                <div>11.31%</div>
+                                <div>11.32%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -151,7 +151,7 @@ span.code {
                                 Other
                             </div>
                             <small>
-                                <div>2.08%</div>
+                                <div>1.99%</div>
                             </small>
                         </div>
                     </section>
